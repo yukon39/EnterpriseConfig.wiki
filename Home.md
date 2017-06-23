@@ -2,5 +2,5 @@
 
 [[Конфигурационный файл EnterpriseConfig.xml|EnterpriseConfig.xml]]
 
-[[Update EnterpiseWebApplications]]
+[[Скрипт Update-EnterpiseWebApplications.ps1|Update EnterpiseWebApplications]]
 
